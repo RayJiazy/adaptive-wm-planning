@@ -5,17 +5,23 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {AnalyticWorldModel,makeScenario,transition,distance,GOAL_TOLERANCE} from '../src/world.js';
 import {CEMPlanner,PRESETS,DEFAULTS} from '../src/planner.js';
+import {NativeWorldModel} from '../src/native.js';
+import {execFileSync} from 'node:child_process';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const args=process.argv.slice(2),get=(name,fallback)=>{const i=args.indexOf(name);return i<0?fallback:args[i+1];};
 const config=JSON.parse(fs.readFileSync(path.join(root,'configs/benchmark.json'),'utf8'));
 config.episodesPerScenario=Number(get('--episodes',config.episodesPerScenario));
 config.seed=Number(get('--seed',config.seed));
+const backend=get('--backend','js');
+if(!['js','cpu','cuda'].includes(backend))throw new Error('Expected --backend js|cpu|cuda');
+config.backend=backend;
 if(!Number.isInteger(config.episodesPerScenario)||config.episodesPerScenario<1)throw new Error('Invalid episode count');
-const out=path.resolve(root,get('--out','results'));
+const out=path.resolve(root,get('--out',backend==='js'?'results':`results/${backend}`));
 fs.mkdirSync(out,{recursive:true});
 const rows=[],steps=[],trajectories=[];
-const model=new AnalyticWorldModel();
+const model=backend==='js'?new AnalyticWorldModel():new NativeWorldModel(backend);
+try {
 // Unrecorded JIT warm-up: wall-clock timings still depend on host load and hardware.
 await new CEMPlanner(model,{...PRESETS['fixed-large'],seed:1}).plan([0.1,0.1],makeScenario('open'));
 const start=performance.now();
@@ -51,11 +57,13 @@ for(const scenarioId of config.scenarios) {
 function writeCsv(name,records){const keys=Object.keys(records[0]);fs.writeFileSync(path.join(out,name),keys.join(',')+'\n'+records.map(r=>keys.map(k=>r[k]).join(',')).join('\n')+'\n');}
 writeCsv('episodes.csv',rows);writeCsv('planning_steps.csv',steps);
 fs.writeFileSync(path.join(out,'trajectories.json'),JSON.stringify(trajectories));
-const sourceFiles=['src/random.js','src/world.js','src/planner.js','tools/run_benchmark.mjs','configs/benchmark.json'];
+const sourceFiles=['src/random.js','src/world.js','src/planner.js','src/native.js','native/rollout.cu','tools/build_cuda.sh','tools/run_benchmark.mjs','configs/benchmark.json'];
 const hashes=Object.fromEntries(sourceFiles.map(f=>[f,crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex')]));
 const manifest={schemaVersion:1,dataOrigin:'measured_analytic_simulation',description:'Actual executions of the included LatentNav-2D analytic simulator. No pretrained visual world model, real robot, or external benchmark was evaluated.',
   timestampUTC:new Date().toISOString(),config,plannerDefaults:DEFAULTS,presets:PRESETS,
-  platform:{os:os.platform(),architecture:os.arch(),cpu:os.cpus()[0]?.model,node:process.version},
+  platform:{os:os.platform(),architecture:os.arch(),cpu:os.cpus()[0]?.model,node:process.version,
+    cudaVisibleDevices:process.env.CUDA_VISIBLE_DEVICES??null,
+    gpu:backend==='cuda'?execFileSync('nvidia-smi',['--query-gpu=index,name,uuid,driver_version,utilization.gpu,memory.used','--format=csv'],{encoding:'utf8'}):null},
   elapsedSeconds:(performance.now()-start)/1000,episodeRows:rows.length,planningRows:steps.length,sourceSHA256:hashes};
 fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
 const summary=config.methods.map(method=>{
@@ -65,3 +73,4 @@ const summary=config.methods.map(method=>{
 });
 fs.writeFileSync(path.join(out,'summary.json'),JSON.stringify(summary,null,2)+'\n');
 console.table(summary);
+} finally {await model.destroy?.();}

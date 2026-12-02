@@ -1,0 +1,42 @@
+[
+  {
+    "method": "fixed-small",
+    "episodes": 9,
+    "success_rate": 1,
+    "mean_rollouts": 288,
+    "mean_latency_ms": 13.364612763157877,
+    "mean_iterations": 3
+  },
+  {
+    "method": "fixed-large",
+    "episodes": 9,
+    "success_rate": 1,
+    "mean_rollouts": 1536,
+    "mean_latency_ms": 36.73986439423077,
+    "mean_iterations": 8
+  },
+  {
+    "method": "adaptive",
+    "episodes": 9,
+    "success_rate": 1,
+    "mean_rollouts": 894.757281553398,
+    "mean_latency_ms": 19.987308000000084,
+    "mean_iterations": 4.660194174757281
+  },
+  {
+    "method": "action-only",
+    "episodes": 9,
+    "success_rate": 1,
+    "mean_rollouts": 794.3529411764706,
+    "mean_latency_ms": 18.52513034313726,
+    "mean_iterations": 4.137254901960785
+  },
+  {
+    "method": "gain-only",
+    "episodes": 9,
+    "success_rate": 1,
+    "mean_rollouts": 834.4615384615385,
+    "mean_latency_ms": 19.468889076923155,
+    "mean_iterations": 4.346153846153846
+  }
+]

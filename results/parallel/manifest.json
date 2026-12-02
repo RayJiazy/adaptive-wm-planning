@@ -1,0 +1,44 @@
+{
+  "timestampUTC": "2026-12-02T09:04:21.474Z",
+  "config": {
+    "populations": [
+      192,
+      1024,
+      8192,
+      65536
+    ],
+    "horizons": [
+      12,
+      48
+    ],
+    "seeds": [
+      596,
+      697,
+      798
+    ],
+    "warmup": 3,
+    "repeats": 9,
+    "atol": 0.00002,
+    "rtol": 0.000002
+  },
+  "sourceSHA256": {
+    "native/rollout.cu": "0cbcdd0562a1f5f1051742077760053f104dcbe9bce2f26e943b585144a59ee6",
+    "src/native.js": "93e8bc964c443c4c9aa55b60ee01cd14c8d46a4b5afd4c86d3fbfdb0ea7f5d1d",
+    "src/world.js": "cce54ef7a08844a3deec7c80a730284a02c1cef228533fa0bf942d44b5af27e0",
+    "src/random.js": "4572a3f82d26726a6dd4278d284ea7084326fa585442c1c44b1f71fad3618c88",
+    "tools/build_cuda.sh": "2a4d0221e3c3898c9b32a0ff2a3fa4c9fb9b4f264fa95da8a89aa74ae4d23f65",
+    "tools/benchmark_parallel.mjs": "d753a75b6e8277eb8a320de0faa1694eec89430ee4b872543f85054c4ad2989d",
+    "configs/parallel.json": "4bc404de9bf5276a57eb1db21bbaa07dcb3088812b8a72860d01389dab61f1b2"
+  },
+  "platform": {
+    "cpu": "AMD EPYC 9654 96-Core Processor",
+    "os": "linux",
+    "node": "v22.22.1",
+    "cudaVisibleDevices": "7",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Fri_Feb_21_20:23:50_PST_2025\nCuda compilation tools, release 12.8, V12.8.93\nBuild cuda_12.8.r12.8/compiler.35583870_0\n",
+    "gpuBefore": "index, name, uuid, driver_version, utilization.gpu [%], memory.used [MiB]\n0, NVIDIA H200, GPU-af76b0ae-a5ba-63e4-dea1-6f4c29e2cad1, 570.195.03, 100 %, 45037 MiB\n1, NVIDIA H200, GPU-18cbac3b-a6ec-84b8-426a-eb83bf9b81b8, 570.195.03, 100 %, 45857 MiB\n2, NVIDIA H200, GPU-bce62961-f600-d965-b0f9-9fccf951a93f, 570.195.03, 100 %, 45593 MiB\n3, NVIDIA H200, GPU-c4da7d49-81b6-afeb-5df1-fe8fe0c2e0e3, 570.195.03, 100 %, 46241 MiB\n4, NVIDIA H200, GPU-a408a86d-76ec-ba49-d3f1-ea4c6222f840, 570.195.03, 100 %, 47295 MiB\n5, NVIDIA H200, GPU-012bbffb-ccc2-f1e2-53eb-bc712c9bad1f, 570.195.03, 94 %, 47333 MiB\n6, NVIDIA H200, GPU-c083c172-7922-5960-65a2-7d8a59536c62, 570.195.03, 100 %, 47109 MiB\n7, NVIDIA H200, GPU-2d1fb7c9-1553-3881-6860-18ad077800b3, 570.195.03, 100 %, 48434 MiB\n",
+    "gpuAfter": "index, name, uuid, driver_version, utilization.gpu [%], memory.used [MiB]\n0, NVIDIA H200, GPU-af76b0ae-a5ba-63e4-dea1-6f4c29e2cad1, 570.195.03, 100 %, 45037 MiB\n1, NVIDIA H200, GPU-18cbac3b-a6ec-84b8-426a-eb83bf9b81b8, 570.195.03, 100 %, 45857 MiB\n2, NVIDIA H200, GPU-bce62961-f600-d965-b0f9-9fccf951a93f, 570.195.03, 100 %, 45653 MiB\n3, NVIDIA H200, GPU-c4da7d49-81b6-afeb-5df1-fe8fe0c2e0e3, 570.195.03, 100 %, 46241 MiB\n4, NVIDIA H200, GPU-a408a86d-76ec-ba49-d3f1-ea4c6222f840, 570.195.03, 100 %, 43335 MiB\n5, NVIDIA H200, GPU-012bbffb-ccc2-f1e2-53eb-bc712c9bad1f, 570.195.03, 100 %, 43465 MiB\n6, NVIDIA H200, GPU-c083c172-7922-5960-65a2-7d8a59536c62, 570.195.03, 100 %, 43303 MiB\n7, NVIDIA H200, GPU-2d1fb7c9-1553-3881-6860-18ad077800b3, 570.195.03, 100 %, 44187 MiB\n"
+  },
+  "timing": "Medians of per-call samples; CUDA event compute, synchronized native service including H2D/D2H, and JS wall including validation/packing/IPC. Single-thread native CPU baseline, same float32 objective. Reused inputs, warmed allocations, no fast-math; shared GPU, no exclusive-device claim.",
+  "samples": 432
+}

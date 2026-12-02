@@ -1,13 +1,17 @@
 {
-  "name": "adaptive-wm-planning",
-  "version": "0.1.0",
+  "name": "gpu-parallel-wm-planning",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Adaptive Parallel Planning with Visual World Models: a research proposal and reproducible planning prototype.",
+  "description": "GPU-parallel trajectory evaluation for world-model planning, with CUDA/CPU benchmarks and reproducible experiments.",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "benchmark": "node tools/run_benchmark.mjs",
-    "plot": "python3 tools/plot_results.py"
+    "build:cuda": "bash tools/build_cuda.sh",
+    "test:cuda": "CUDA_TEST=1 node --test tests/*.test.mjs",
+    "benchmark": "node tools/benchmark_parallel.mjs",
+    "benchmark:planning": "node tools/run_benchmark.mjs",
+    "plot": "python3 tools/plot_parallel.py",
+    "plot:legacy": "python3 tools/plot_results.py"
   },
   "engines": {
     "node": ">=18"

@@ -1,0 +1,4322 @@
+[
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.6109519999999975,
+    "computeMs": 0.150021,
+    "serviceMs": 0.150021
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 1.8271359999999959,
+    "computeMs": 0.013472000136971474,
+    "serviceMs": 1.377584
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.848296000000005,
+    "computeMs": 0.013311999849975109,
+    "serviceMs": 4.091853
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.6352219999999988,
+    "computeMs": 0.150071,
+    "serviceMs": 0.150071
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.49737100000004375,
+    "computeMs": 0.150031,
+    "serviceMs": 0.150031
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 3.334120999999982,
+    "computeMs": 0.013055999763309956,
+    "serviceMs": 3.03971
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.814616000000001,
+    "computeMs": 0.013504000380635262,
+    "serviceMs": 4.418955
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.46301200000004883,
+    "computeMs": 0.15018,
+    "serviceMs": 0.15018
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.47939099999996415,
+    "computeMs": 0.148361,
+    "serviceMs": 0.148361
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.6761920000000146,
+    "computeMs": 0.013311999849975109,
+    "serviceMs": 3.337591
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.672255999999948,
+    "computeMs": 0.013344000093638897,
+    "serviceMs": 4.326114
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.4409009999999398,
+    "computeMs": 0.15026,
+    "serviceMs": 0.15026
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.3787409999999909,
+    "computeMs": 0.148411,
+    "serviceMs": 0.148411
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 3.7848319999999376,
+    "computeMs": 0.013088000006973743,
+    "serviceMs": 3.542972
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.79571599999997,
+    "computeMs": 0.013632000423967838,
+    "serviceMs": 4.459555
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.4528209999999717,
+    "computeMs": 0.15003,
+    "serviceMs": 0.15003
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.3927519999999731,
+    "computeMs": 0.14843,
+    "serviceMs": 0.14843
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.725242000000094,
+    "computeMs": 0.013376000337302685,
+    "serviceMs": 3.503062
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.4242819999999483,
+    "computeMs": 0.14998,
+    "serviceMs": 0.14998
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 4.304944000000091,
+    "computeMs": 0.01206399966031313,
+    "serviceMs": 3.996993
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.6946759999999585,
+    "computeMs": 0.012032000347971916,
+    "serviceMs": 4.361974
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.5275609999999915,
+    "computeMs": 0.149981,
+    "serviceMs": 0.149981
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.49523199999998724,
+    "computeMs": 0.14993,
+    "serviceMs": 0.14993
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 3.695921999999996,
+    "computeMs": 0.011776000261306763,
+    "serviceMs": 3.364681
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.639115000000061,
+    "computeMs": 0.011807999573647976,
+    "serviceMs": 4.300575
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.4607220000000325,
+    "computeMs": 0.150271,
+    "serviceMs": 0.150271
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.41523099999994884,
+    "computeMs": 0.14997,
+    "serviceMs": 0.14997
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.7309920000000147,
+    "computeMs": 0.01190400030463934,
+    "serviceMs": 3.497301
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.5318749999999,
+    "computeMs": 0.011680000461637974,
+    "serviceMs": 4.195114
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.44835199999999986,
+    "computeMs": 0.149971,
+    "serviceMs": 0.149971
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.3847609999999122,
+    "computeMs": 0.148201,
+    "serviceMs": 0.148201
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 3.844812999999931,
+    "computeMs": 0.01235199999064207,
+    "serviceMs": 3.537481
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.7018849999999475,
+    "computeMs": 0.011935999616980553,
+    "serviceMs": 4.345734
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.44425200000000586,
+    "computeMs": 0.15766,
+    "serviceMs": 0.15766
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.3875510000000304,
+    "computeMs": 0.148481,
+    "serviceMs": 0.148481
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.7471719999999777,
+    "computeMs": 0.011807999573647976,
+    "serviceMs": 3.515622
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.45304200000009587,
+    "computeMs": 0.149261,
+    "serviceMs": 0.149261
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 4.157583000000045,
+    "computeMs": 0.012896000407636166,
+    "serviceMs": 3.842013
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.685185999999931,
+    "computeMs": 0.012543999589979649,
+    "serviceMs": 4.343514
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.513311999999928,
+    "computeMs": 0.14925,
+    "serviceMs": 0.14925
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.41592100000002574,
+    "computeMs": 0.148271,
+    "serviceMs": 0.148271
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 3.77374199999997,
+    "computeMs": 0.012896000407636166,
+    "serviceMs": 3.464711
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.670035999999982,
+    "computeMs": 0.012896000407636166,
+    "serviceMs": 4.333014
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.45283099999994647,
+    "computeMs": 0.149441,
+    "serviceMs": 0.149441
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.43051200000002154,
+    "computeMs": 0.14925,
+    "serviceMs": 0.14925
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.7666719999999714,
+    "computeMs": 0.012864000163972378,
+    "serviceMs": 3.492102
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.74044600000002,
+    "computeMs": 0.012671999633312225,
+    "serviceMs": 4.413404
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.5274909999999409,
+    "computeMs": 0.149571,
+    "serviceMs": 0.149571
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.4449020000000701,
+    "computeMs": 0.14827,
+    "serviceMs": 0.14827
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 3.7308719999999767,
+    "computeMs": 0.012671999633312225,
+    "serviceMs": 3.416842
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.720236,
+    "computeMs": 0.013248000293970108,
+    "serviceMs": 4.374484
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.4626909999999498,
+    "computeMs": 0.14933,
+    "serviceMs": 0.14933
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.4377719999999954,
+    "computeMs": 0.14925,
+    "serviceMs": 0.14925
+  },
+  {
+    "population": 192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.6891820000000735,
+    "computeMs": 0.012992000207304955,
+    "serviceMs": 3.452581
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 1.804206000000022,
+    "computeMs": 0.794093,
+    "serviceMs": 0.794093
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 2.5642589999999927,
+    "computeMs": 1.7390400171279907,
+    "serviceMs": 1.771576
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.683845000000019,
+    "computeMs": 3.6424319744110107,
+    "serviceMs": 3.673932
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 1.5618449999999484,
+    "computeMs": 0.804703,
+    "serviceMs": 0.804703
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 1.5989459999999553,
+    "computeMs": 0.806192,
+    "serviceMs": 0.806192
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 1.3926640000000816,
+    "computeMs": 0.721343994140625,
+    "serviceMs": 0.760233
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.729765999999927,
+    "computeMs": 4.0780158042907715,
+    "serviceMs": 4.108694
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 1.706735999999978,
+    "computeMs": 0.809772,
+    "serviceMs": 0.809772
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 1.486964999999941,
+    "computeMs": 0.794552,
+    "serviceMs": 0.794552
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 1.5466649999999618,
+    "computeMs": 0.8470720052719116,
+    "serviceMs": 0.875363
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.6981250000000045,
+    "computeMs": 4.021696090698242,
+    "serviceMs": 4.050763
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 1.4759050000000116,
+    "computeMs": 0.793893,
+    "serviceMs": 0.793893
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 1.665956000000051,
+    "computeMs": 0.794112,
+    "serviceMs": 0.794112
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 1.5467649999999367,
+    "computeMs": 0.9021440148353577,
+    "serviceMs": 0.930173
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 2.46225800000002,
+    "computeMs": 1.5270400047302246,
+    "serviceMs": 1.814626
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 1.4707649999999148,
+    "computeMs": 0.809993,
+    "serviceMs": 0.809993
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 1.400525000000016,
+    "computeMs": 0.791092,
+    "serviceMs": 0.791092
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 1.624734999999987,
+    "computeMs": 0.7646080255508423,
+    "serviceMs": 0.800033
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 1.465795000000071,
+    "computeMs": 0.795593,
+    "serviceMs": 0.795593
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 2.7602190000000064,
+    "computeMs": 1.466752052307129,
+    "serviceMs": 1.876266
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 2.4096380000000863,
+    "computeMs": 1.291424036026001,
+    "serviceMs": 1.786365
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 1.4694449999999506,
+    "computeMs": 0.795572,
+    "serviceMs": 0.795572
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 1.6741550000000416,
+    "computeMs": 0.795573,
+    "serviceMs": 0.795573
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 1.3959949999999708,
+    "computeMs": 0.590175986289978,
+    "serviceMs": 0.750353
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 2.4383080000000064,
+    "computeMs": 1.4257919788360596,
+    "serviceMs": 1.801396
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 1.5542349999999487,
+    "computeMs": 0.795753,
+    "serviceMs": 0.795753
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 1.5414550000000418,
+    "computeMs": 0.795443,
+    "serviceMs": 0.795443
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 1.4492050000000063,
+    "computeMs": 0.06572800129652023,
+    "serviceMs": 0.319631
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 2.429298000000017,
+    "computeMs": 1.579103946685791,
+    "serviceMs": 1.758816
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 1.5458150000000614,
+    "computeMs": 0.812282,
+    "serviceMs": 0.812282
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 1.891836000000012,
+    "computeMs": 0.795563,
+    "serviceMs": 0.795563
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 3.2068009999999276,
+    "computeMs": 2.081792116165161,
+    "serviceMs": 2.121137
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 2.4394780000000083,
+    "computeMs": 1.4841920137405396,
+    "serviceMs": 1.716676
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 1.488034999999968,
+    "computeMs": 0.795503,
+    "serviceMs": 0.795503
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 1.6675259999999525,
+    "computeMs": 0.795482,
+    "serviceMs": 0.795482
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 1.3171539999999595,
+    "computeMs": 0.2714880108833313,
+    "serviceMs": 0.316091
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 1.5232349999999997,
+    "computeMs": 0.790482,
+    "serviceMs": 0.790482
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 2.8120289999999386,
+    "computeMs": 2.0899839401245117,
+    "serviceMs": 2.136038
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 3.5094520000000102,
+    "computeMs": 2.74947190284729,
+    "serviceMs": 2.783929
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 1.5416249999999536,
+    "computeMs": 0.792662,
+    "serviceMs": 0.792662
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 1.482484999999997,
+    "computeMs": 0.808162,
+    "serviceMs": 0.808162
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 1.6098250000000007,
+    "computeMs": 0.9243839979171753,
+    "serviceMs": 0.972833
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.736635999999976,
+    "computeMs": 4.011328220367432,
+    "serviceMs": 4.041793
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 1.558255000000031,
+    "computeMs": 0.810382,
+    "serviceMs": 0.810382
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 1.4646750000000566,
+    "computeMs": 0.792762,
+    "serviceMs": 0.792762
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 1.5973050000000057,
+    "computeMs": 0.9134079813957214,
+    "serviceMs": 0.955034
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.788005999999996,
+    "computeMs": 4.068831920623779,
+    "serviceMs": 4.097963
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 1.4906650000000354,
+    "computeMs": 0.794622,
+    "serviceMs": 0.794622
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 1.5081450000000132,
+    "computeMs": 0.792582,
+    "serviceMs": 0.792582
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 1.6139050000000452,
+    "computeMs": 0.9467840194702148,
+    "serviceMs": 0.985713
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.697934999999916,
+    "computeMs": 4.048736095428467,
+    "serviceMs": 4.073813
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 1.4536550000000261,
+    "computeMs": 0.792613,
+    "serviceMs": 0.792613
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 1.4496349999999438,
+    "computeMs": 0.810333,
+    "serviceMs": 0.810333
+  },
+  {
+    "population": 1024,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 1.811366000000021,
+    "computeMs": 1.1261440515518188,
+    "serviceMs": 1.163914
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 10.889516000000185,
+    "computeMs": 6.278871,
+    "serviceMs": 6.278871
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 9.225590000000011,
+    "computeMs": 4.621119976043701,
+    "serviceMs": 4.736196
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 9.23766999999998,
+    "computeMs": 4.333216190338135,
+    "serviceMs": 4.440084
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 10.848797000000104,
+    "computeMs": 6.270301,
+    "serviceMs": 6.270301
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 11.093136000000186,
+    "computeMs": 6.291931,
+    "serviceMs": 6.291931
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 9.323510999999826,
+    "computeMs": 4.469759941101074,
+    "serviceMs": 4.593795
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 9.3215110000001,
+    "computeMs": 4.697216033935547,
+    "serviceMs": 4.809666
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 11.021505999999818,
+    "computeMs": 6.270711,
+    "serviceMs": 6.270711
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 10.885236000000077,
+    "computeMs": 6.288901,
+    "serviceMs": 6.288901
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 5.453388000000132,
+    "computeMs": 0.47974398732185364,
+    "serviceMs": 0.603482
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 9.298540999999886,
+    "computeMs": 4.696320056915283,
+    "serviceMs": 4.806136
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 10.994416000000001,
+    "computeMs": 6.278561,
+    "serviceMs": 6.278561
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 10.912795999999844,
+    "computeMs": 6.292821,
+    "serviceMs": 6.292821
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 5.4171279999998205,
+    "computeMs": 0.4585919976234436,
+    "serviceMs": 0.616402
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 9.344781000000012,
+    "computeMs": 4.641056060791016,
+    "serviceMs": 4.748086
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 12.160159999999905,
+    "computeMs": 6.965473,
+    "serviceMs": 6.965473
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 12.073759999999993,
+    "computeMs": 6.938033,
+    "serviceMs": 6.938033
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 7.6795350000002145,
+    "computeMs": 2.5980160236358643,
+    "serviceMs": 2.722789
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 10.661015000000134,
+    "computeMs": 6.958973,
+    "serviceMs": 6.958973
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 5.506928000000016,
+    "computeMs": 1.552448034286499,
+    "serviceMs": 1.668845
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.674796000000015,
+    "computeMs": 0.9683840274810791,
+    "serviceMs": 1.073684
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 10.730034999999816,
+    "computeMs": 6.953823,
+    "serviceMs": 6.953823
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 10.619235000000117,
+    "computeMs": 6.952483,
+    "serviceMs": 6.952483
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 8.678319000000101,
+    "computeMs": 4.699647903442383,
+    "serviceMs": 4.817446
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.568025000000034,
+    "computeMs": 0.6450560092926025,
+    "serviceMs": 0.748383
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 10.614154999999982,
+    "computeMs": 6.944973,
+    "serviceMs": 6.944973
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 10.731645000000071,
+    "computeMs": 6.968843,
+    "serviceMs": 6.968843
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 6.144671000000017,
+    "computeMs": 2.372191905975342,
+    "serviceMs": 2.488638
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.649844999999914,
+    "computeMs": 0.7517120242118835,
+    "serviceMs": 0.881643
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 10.637564999999995,
+    "computeMs": 6.944773,
+    "serviceMs": 6.944773
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 10.708675999999969,
+    "computeMs": 6.952863,
+    "serviceMs": 6.952863
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 6.254740999999967,
+    "computeMs": 2.460767984390259,
+    "serviceMs": 2.584598
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.722635000000082,
+    "computeMs": 0.6976000070571899,
+    "serviceMs": 0.808143
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 10.5308050000001,
+    "computeMs": 6.954743,
+    "serviceMs": 6.954743
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 10.804805000000215,
+    "computeMs": 6.965942,
+    "serviceMs": 6.965942
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 5.92459000000008,
+    "computeMs": 2.0154879093170166,
+    "serviceMs": 2.134067
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 10.630036000000018,
+    "computeMs": 6.926194,
+    "serviceMs": 6.926194
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 5.575178000000051,
+    "computeMs": 1.7565120458602905,
+    "serviceMs": 1.870716
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.703174999999874,
+    "computeMs": 0.8121600151062012,
+    "serviceMs": 0.945293
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 10.544394999999895,
+    "computeMs": 6.920443,
+    "serviceMs": 6.920443
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 10.703706000000011,
+    "computeMs": 6.927913,
+    "serviceMs": 6.927913
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 5.468916999999919,
+    "computeMs": 1.7131839990615845,
+    "serviceMs": 1.828525
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.702745999999934,
+    "computeMs": 0.7884160280227661,
+    "serviceMs": 0.892113
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 10.685815000000048,
+    "computeMs": 6.916582,
+    "serviceMs": 6.916582
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 10.643925999999965,
+    "computeMs": 6.926404,
+    "serviceMs": 6.926404
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 6.04017900000008,
+    "computeMs": 2.052000045776367,
+    "serviceMs": 2.174376
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.686635999999908,
+    "computeMs": 0.9549440145492554,
+    "serviceMs": 1.079294
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 10.740346000000045,
+    "computeMs": 6.919143,
+    "serviceMs": 6.919143
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 10.570005000000037,
+    "computeMs": 6.927873,
+    "serviceMs": 6.927873
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 6.10741999999982,
+    "computeMs": 2.1420159339904785,
+    "serviceMs": 2.262737
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.782264999999825,
+    "computeMs": 1.0387200117111206,
+    "serviceMs": 1.147423
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 10.911877000000004,
+    "computeMs": 6.922113,
+    "serviceMs": 6.922113
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 10.60921499999995,
+    "computeMs": 6.926743,
+    "serviceMs": 6.926743
+  },
+  {
+    "population": 8192,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 5.757208999999875,
+    "computeMs": 1.7754559516906738,
+    "serviceMs": 1.890986
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 45.75401099999999,
+    "computeMs": 31.245984,
+    "serviceMs": 31.245984
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 17.260487999999896,
+    "computeMs": 2.06166410446167,
+    "serviceMs": 2.478438
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 18.444210999999996,
+    "computeMs": 3.5011839866638184,
+    "serviceMs": 3.903643
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 57.25511000000006,
+    "computeMs": 36.699862,
+    "serviceMs": 36.699862
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 34.471254000000044,
+    "computeMs": 20.306937,
+    "serviceMs": 20.306937
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 17.637788999999884,
+    "computeMs": 2.285183906555176,
+    "serviceMs": 2.72755
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 18.291529999999966,
+    "computeMs": 3.35427188873291,
+    "serviceMs": 3.749372
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 34.50820399999975,
+    "computeMs": 20.292047,
+    "serviceMs": 20.292047
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 35.87622899999997,
+    "computeMs": 21.619632,
+    "serviceMs": 21.619632
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 16.740085999999792,
+    "computeMs": 1.5813759565353394,
+    "serviceMs": 2.053166
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 16.166004000000157,
+    "computeMs": 1.3626879453659058,
+    "serviceMs": 1.761186
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 35.73070800000005,
+    "computeMs": 21.500201,
+    "serviceMs": 21.500201
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 35.629057999999986,
+    "computeMs": 21.331711,
+    "serviceMs": 21.331711
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 17.83994900000016,
+    "computeMs": 2.9011518955230713,
+    "serviceMs": 3.323041
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 18.357110999999804,
+    "computeMs": 3.0409278869628906,
+    "serviceMs": 3.436541
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 34.69386500000019,
+    "computeMs": 20.296117,
+    "serviceMs": 20.296117
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 34.41631400000006,
+    "computeMs": 20.309197,
+    "serviceMs": 20.309197
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 17.50518800000009,
+    "computeMs": 2.513439893722534,
+    "serviceMs": 2.93624
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 34.6935739999999,
+    "computeMs": 20.320838,
+    "serviceMs": 20.320838
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 18.32130099999995,
+    "computeMs": 3.193567991256714,
+    "serviceMs": 3.628262
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 18.376130999999987,
+    "computeMs": 3.3107519149780273,
+    "serviceMs": 3.728803
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 49.06997300000012,
+    "computeMs": 34.737066,
+    "serviceMs": 34.737066
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 40.55642499999976,
+    "computeMs": 26.068787,
+    "serviceMs": 26.068787
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 18.41223200000013,
+    "computeMs": 3.2297279834747314,
+    "serviceMs": 3.653492
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 18.31331999999975,
+    "computeMs": 3.228991985321045,
+    "serviceMs": 3.626062
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 46.71044600000005,
+    "computeMs": 32.328637,
+    "serviceMs": 32.328637
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 36.54988200000025,
+    "computeMs": 22.165094,
+    "serviceMs": 22.165094
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 16.638695000000098,
+    "computeMs": 1.409600019454956,
+    "serviceMs": 1.831806
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 18.169529999999668,
+    "computeMs": 3.187040090560913,
+    "serviceMs": 3.604552
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 35.14243699999997,
+    "computeMs": 20.325507,
+    "serviceMs": 20.325507
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 36.61936199999991,
+    "computeMs": 22.370255,
+    "serviceMs": 22.370255
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 16.634114999999838,
+    "computeMs": 1.4712640047073364,
+    "serviceMs": 1.909416
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 17.15870700000005,
+    "computeMs": 2.0895040035247803,
+    "serviceMs": 2.489528
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 34.99515700000029,
+    "computeMs": 20.319657,
+    "serviceMs": 20.319657
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 36.06277,
+    "computeMs": 21.816712,
+    "serviceMs": 21.816712
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 19.384344000000056,
+    "computeMs": 4.235551834106445,
+    "serviceMs": 4.670245
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 34.65668600000026,
+    "computeMs": 20.278838,
+    "serviceMs": 20.278838
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 17.94064900000012,
+    "computeMs": 2.7962241172790527,
+    "serviceMs": 3.20576
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 18.40541099999973,
+    "computeMs": 3.28656005859375,
+    "serviceMs": 3.721442
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 47.62343899999996,
+    "computeMs": 32.934929,
+    "serviceMs": 32.934929
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 39.75523199999998,
+    "computeMs": 25.486384,
+    "serviceMs": 25.486384
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 19.88424599999962,
+    "computeMs": 4.528575897216797,
+    "serviceMs": 4.950426
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 18.007939999999962,
+    "computeMs": 3.150912046432495,
+    "serviceMs": 3.546591
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 49.30455400000028,
+    "computeMs": 34.712006,
+    "serviceMs": 34.712006
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 42.620903,
+    "computeMs": 28.102274,
+    "serviceMs": 28.102274
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 17.222527000000355,
+    "computeMs": 2.0794880390167236,
+    "serviceMs": 2.533309
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 18.247101000000384,
+    "computeMs": 3.2071681022644043,
+    "serviceMs": 3.602872
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 34.64222599999994,
+    "computeMs": 20.281798,
+    "serviceMs": 20.281798
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 35.98783000000003,
+    "computeMs": 21.673382,
+    "serviceMs": 21.673382
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 19.421105000000352,
+    "computeMs": 4.233503818511963,
+    "serviceMs": 4.663485
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 18.39739099999997,
+    "computeMs": 3.3947839736938477,
+    "serviceMs": 3.823343
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 34.640386000000035,
+    "computeMs": 20.281808,
+    "serviceMs": 20.281808
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 35.717609000000266,
+    "computeMs": 21.307211,
+    "serviceMs": 21.307211
+  },
+  {
+    "population": 65536,
+    "horizon": 12,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 19.826735999999983,
+    "computeMs": 4.719264030456543,
+    "serviceMs": 5.137687
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.47792200000003504,
+    "computeMs": 0.239031,
+    "serviceMs": 0.239031
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 4.242073999999775,
+    "computeMs": 3.9832639694213867,
+    "serviceMs": 4.017644
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.819156999999905,
+    "computeMs": 4.5008320808410645,
+    "serviceMs": 4.532535
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.4718409999995856,
+    "computeMs": 0.239051,
+    "serviceMs": 0.239051
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.4637619999994058,
+    "computeMs": 0.251661,
+    "serviceMs": 0.251661
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 3.782782000000225,
+    "computeMs": 3.494080066680908,
+    "serviceMs": 3.528422
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.732805999999982,
+    "computeMs": 4.408768177032471,
+    "serviceMs": 4.441125
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.7370129999999335,
+    "computeMs": 0.478442,
+    "serviceMs": 0.478442
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.7240920000003825,
+    "computeMs": 0.478072,
+    "serviceMs": 0.478072
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.264991000000009,
+    "computeMs": 2.9509758949279785,
+    "serviceMs": 2.99062
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.718995999999606,
+    "computeMs": 4.333087921142578,
+    "serviceMs": 4.385314
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.8677030000008017,
+    "computeMs": 0.597662,
+    "serviceMs": 0.597662
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.8979829999998401,
+    "computeMs": 0.597602,
+    "serviceMs": 0.597602
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 2.9207390000001396,
+    "computeMs": 2.5851199626922607,
+    "serviceMs": 2.640219
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.67259600000034,
+    "computeMs": 4.41648006439209,
+    "serviceMs": 4.452235
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.8785930000003646,
+    "computeMs": 0.612202,
+    "serviceMs": 0.612202
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.7997629999999845,
+    "computeMs": 0.588641,
+    "serviceMs": 0.588641
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.081970000000183,
+    "computeMs": 2.776927947998047,
+    "serviceMs": 2.82474
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.8785729999999603,
+    "computeMs": 0.598612,
+    "serviceMs": 0.598612
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 3.8770430000004126,
+    "computeMs": 3.587615966796875,
+    "serviceMs": 3.617692
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.777385999999751,
+    "computeMs": 4.467840194702148,
+    "serviceMs": 4.506125
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.8783829999993031,
+    "computeMs": 0.598752,
+    "serviceMs": 0.598752
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.8531830000001719,
+    "computeMs": 0.598732,
+    "serviceMs": 0.598732
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 2.9852800000007846,
+    "computeMs": 2.7440319061279297,
+    "serviceMs": 2.77404
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.717525000000023,
+    "computeMs": 4.448160171508789,
+    "serviceMs": 4.479675
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.8611129999999321,
+    "computeMs": 0.598912,
+    "serviceMs": 0.598912
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.8015230000000884,
+    "computeMs": 0.588702,
+    "serviceMs": 0.588702
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.0531899999996313,
+    "computeMs": 2.81494402885437,
+    "serviceMs": 2.846029
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.696936000000278,
+    "computeMs": 4.401504039764404,
+    "serviceMs": 4.444615
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.8557330000003276,
+    "computeMs": 0.598762,
+    "serviceMs": 0.598762
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.8891729999995732,
+    "computeMs": 0.613653,
+    "serviceMs": 0.613653
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 1.7173149999998714,
+    "computeMs": 1.4138879776000977,
+    "serviceMs": 1.462945
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.735216000000037,
+    "computeMs": 4.43609619140625,
+    "serviceMs": 4.481445
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.8548430000000735,
+    "computeMs": 0.598532,
+    "serviceMs": 0.598532
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.8637029999999868,
+    "computeMs": 0.611972,
+    "serviceMs": 0.611972
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.0021600000000035,
+    "computeMs": 2.706559896469116,
+    "serviceMs": 2.753539
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 0.871382000000267,
+    "computeMs": 0.596252,
+    "serviceMs": 0.596252
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 3.8405629999997473,
+    "computeMs": 3.5818560123443604,
+    "serviceMs": 3.614102
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.761026000000129,
+    "computeMs": 4.507552146911621,
+    "serviceMs": 4.537445
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 0.875543000000107,
+    "computeMs": 0.610332,
+    "serviceMs": 0.610332
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 0.8068130000001474,
+    "computeMs": 0.589362,
+    "serviceMs": 0.589362
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 2.9956700000002456,
+    "computeMs": 2.762784004211426,
+    "serviceMs": 2.78907
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.756225999999515,
+    "computeMs": 4.494016170501709,
+    "serviceMs": 4.523855
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 0.8339219999998022,
+    "computeMs": 0.596512,
+    "serviceMs": 0.596512
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 0.4318619999994553,
+    "computeMs": 0.238571,
+    "serviceMs": 0.238571
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 3.464810999999827,
+    "computeMs": 3.203552007675171,
+    "serviceMs": 3.261831
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.732256000000234,
+    "computeMs": 4.481247901916504,
+    "serviceMs": 4.516255
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 0.43112199999995937,
+    "computeMs": 0.236591,
+    "serviceMs": 0.236591
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 0.4398409999994328,
+    "computeMs": 0.235011,
+    "serviceMs": 0.235011
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 3.8695729999999458,
+    "computeMs": 3.5924479961395264,
+    "serviceMs": 3.617242
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.688196000000062,
+    "computeMs": 4.3886399269104,
+    "serviceMs": 4.417494
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 0.45545099999981176,
+    "computeMs": 0.240771,
+    "serviceMs": 0.240771
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 0.43121200000041426,
+    "computeMs": 0.234681,
+    "serviceMs": 0.234681
+  },
+  {
+    "population": 192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.8253819999999905,
+    "computeMs": 3.565664052963257,
+    "serviceMs": 3.589272
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 2.2257869999994,
+    "computeMs": 1.262404,
+    "serviceMs": 1.262404
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 2.3075079999998707,
+    "computeMs": 1.3994879722595215,
+    "serviceMs": 1.452495
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.703054999999949,
+    "computeMs": 3.8018240928649902,
+    "serviceMs": 3.848833
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 2.251368000000184,
+    "computeMs": 1.257164,
+    "serviceMs": 1.257164
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 2.226886999999806,
+    "computeMs": 1.262074,
+    "serviceMs": 1.262074
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 2.2951980000007097,
+    "computeMs": 1.223039984703064,
+    "serviceMs": 1.271144
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 2.578128999999535,
+    "computeMs": 1.665727972984314,
+    "serviceMs": 1.710625
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 2.085257000000638,
+    "computeMs": 1.253585,
+    "serviceMs": 1.253585
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 2.23943700000018,
+    "computeMs": 1.253124,
+    "serviceMs": 1.253124
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 4.989446999999927,
+    "computeMs": 3.970560073852539,
+    "serviceMs": 4.022014
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.689454999999725,
+    "computeMs": 3.6743359565734863,
+    "serviceMs": 3.729892
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 2.1103769999999713,
+    "computeMs": 1.254014,
+    "serviceMs": 1.254014
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 2.0942070000000967,
+    "computeMs": 1.259594,
+    "serviceMs": 1.259594
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 5.125957999999628,
+    "computeMs": 4.061312198638916,
+    "serviceMs": 4.114013
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.663524999999936,
+    "computeMs": 3.6015679836273193,
+    "serviceMs": 3.651122
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 2.2691979999999603,
+    "computeMs": 1.260134,
+    "serviceMs": 1.260134
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 2.1048469999996087,
+    "computeMs": 1.252815,
+    "serviceMs": 1.252815
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 4.934366000000409,
+    "computeMs": 4.004672050476074,
+    "serviceMs": 4.056194
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 2.230236999999761,
+    "computeMs": 1.261704,
+    "serviceMs": 1.261704
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 2.3790769999995973,
+    "computeMs": 1.4721599817276,
+    "serviceMs": 1.524155
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.705055999999786,
+    "computeMs": 3.8072640895843506,
+    "serviceMs": 3.854733
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 2.2659780000003593,
+    "computeMs": 1.252994,
+    "serviceMs": 1.252994
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 2.255967000000055,
+    "computeMs": 1.251774,
+    "serviceMs": 1.251774
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 4.665596000000733,
+    "computeMs": 3.621567964553833,
+    "serviceMs": 3.677623
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.737786000000597,
+    "computeMs": 3.8176960945129395,
+    "serviceMs": 3.867342
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 2.095647000000099,
+    "computeMs": 1.253355,
+    "serviceMs": 1.253355
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 2.2695770000000266,
+    "computeMs": 1.252254,
+    "serviceMs": 1.252254
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 4.874786999999742,
+    "computeMs": 3.8623039722442627,
+    "serviceMs": 3.911773
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.788845999999467,
+    "computeMs": 3.7153279781341553,
+    "serviceMs": 3.767182
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 2.1195669999997335,
+    "computeMs": 1.252454,
+    "serviceMs": 1.252454
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 2.082926999999472,
+    "computeMs": 1.251894,
+    "serviceMs": 1.251894
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 5.076325999999426,
+    "computeMs": 4.0088958740234375,
+    "serviceMs": 4.059173
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.650425000000723,
+    "computeMs": 3.598912000656128,
+    "serviceMs": 3.646242
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 2.234306999999717,
+    "computeMs": 1.252564,
+    "serviceMs": 1.252564
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 2.1083580000004076,
+    "computeMs": 1.251924,
+    "serviceMs": 1.251924
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 4.914716000000226,
+    "computeMs": 4.0004801750183105,
+    "serviceMs": 4.058734
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 2.224287000000004,
+    "computeMs": 1.255054,
+    "serviceMs": 1.255054
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 5.612048999999388,
+    "computeMs": 4.693920135498047,
+    "serviceMs": 4.743116
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 4.714154999999664,
+    "computeMs": 3.7956480979919434,
+    "serviceMs": 3.847833
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 2.255047999999988,
+    "computeMs": 1.260964,
+    "serviceMs": 1.260964
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 2.2397170000003825,
+    "computeMs": 1.253384,
+    "serviceMs": 1.253384
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 4.856576999999561,
+    "computeMs": 3.7598400115966797,
+    "serviceMs": 3.826352
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 4.769005999999536,
+    "computeMs": 3.7970879077911377,
+    "serviceMs": 3.854803
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 2.15419699999984,
+    "computeMs": 1.254025,
+    "serviceMs": 1.254025
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 2.2754669999994803,
+    "computeMs": 1.261334,
+    "serviceMs": 1.261334
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 4.811255999999958,
+    "computeMs": 3.7480640411376953,
+    "serviceMs": 3.822992
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 4.683906000000206,
+    "computeMs": 3.671999931335449,
+    "serviceMs": 3.719492
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 2.1161670000001322,
+    "computeMs": 1.255084,
+    "serviceMs": 1.255084
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 2.127457000000504,
+    "computeMs": 1.254144,
+    "serviceMs": 1.254144
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 5.110827000000427,
+    "computeMs": 4.021215915679932,
+    "serviceMs": 4.077704
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 4.758955999999671,
+    "computeMs": 3.668351888656616,
+    "serviceMs": 3.724142
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 2.293598000000202,
+    "computeMs": 1.254265,
+    "serviceMs": 1.254265
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 2.1240569999999934,
+    "computeMs": 1.259374,
+    "serviceMs": 1.259374
+  },
+  {
+    "population": 1024,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 3.603681999999935,
+    "computeMs": 2.6879360675811768,
+    "serviceMs": 2.744609
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 16.805146000000605,
+    "computeMs": 10.154444,
+    "serviceMs": 10.154444
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 9.26879100000042,
+    "computeMs": 2.2866880893707275,
+    "serviceMs": 2.478879
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 9.205050999999912,
+    "computeMs": 2.1218559741973877,
+    "serviceMs": 2.315697
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 17.07370699999956,
+    "computeMs": 10.173504,
+    "serviceMs": 10.173504
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 17.037677000000258,
+    "computeMs": 10.164394,
+    "serviceMs": 10.164394
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 11.692669000000024,
+    "computeMs": 4.618527889251709,
+    "serviceMs": 4.828986
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 9.262821000000258,
+    "computeMs": 2.2895679473876953,
+    "serviceMs": 2.477758
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 17.21589700000004,
+    "computeMs": 10.172054,
+    "serviceMs": 10.172054
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 17.07901700000002,
+    "computeMs": 10.166964,
+    "serviceMs": 10.166964
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 10.710815999999795,
+    "computeMs": 3.693567991256714,
+    "serviceMs": 3.895233
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 9.252921000000242,
+    "computeMs": 2.2322239875793457,
+    "serviceMs": 2.428418
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 17.103047000000515,
+    "computeMs": 10.176114,
+    "serviceMs": 10.176114
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 17.006046999999853,
+    "computeMs": 10.175404,
+    "serviceMs": 10.175404
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 11.668259000000035,
+    "computeMs": 4.558176040649414,
+    "serviceMs": 4.789656
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 9.301830999999765,
+    "computeMs": 2.320064067840576,
+    "serviceMs": 2.510158
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 17.144766999999774,
+    "computeMs": 10.169614,
+    "serviceMs": 10.169614
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 16.983956999999464,
+    "computeMs": 10.173285,
+    "serviceMs": 10.173285
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 11.633798999999271,
+    "computeMs": 4.563968181610107,
+    "serviceMs": 4.776335
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 16.99225700000079,
+    "computeMs": 10.179294,
+    "serviceMs": 10.179294
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 9.3288220000004,
+    "computeMs": 2.347775936126709,
+    "serviceMs": 2.541188
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 9.264271000000008,
+    "computeMs": 2.359999895095825,
+    "serviceMs": 2.540848
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 17.054407000000538,
+    "computeMs": 10.178074,
+    "serviceMs": 10.178074
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 17.067606999999953,
+    "computeMs": 10.176654,
+    "serviceMs": 10.176654
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 11.54102899999998,
+    "computeMs": 4.486976146697998,
+    "serviceMs": 4.692576
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 9.26705099999981,
+    "computeMs": 2.2597761154174805,
+    "serviceMs": 2.471149
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 17.06624699999975,
+    "computeMs": 10.183184,
+    "serviceMs": 10.183184
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 17.01659700000073,
+    "computeMs": 10.174994,
+    "serviceMs": 10.174994
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 10.291534999999385,
+    "computeMs": 3.2320001125335693,
+    "serviceMs": 3.436922
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 9.239580999999816,
+    "computeMs": 2.1941120624542236,
+    "serviceMs": 2.394108
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 17.101826999999503,
+    "computeMs": 10.182254,
+    "serviceMs": 10.182254
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 17.00812700000006,
+    "computeMs": 10.169954,
+    "serviceMs": 10.169954
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 11.809068999999909,
+    "computeMs": 4.538847923278809,
+    "serviceMs": 4.754405
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 9.084390999999414,
+    "computeMs": 2.089184045791626,
+    "serviceMs": 2.276797
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 20.13457699999981,
+    "computeMs": 10.184724,
+    "serviceMs": 10.184724
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 17.090217999999368,
+    "computeMs": 10.162294,
+    "serviceMs": 10.162294
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 8.342827999999827,
+    "computeMs": 1.1531519889831543,
+    "serviceMs": 1.362035
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 23.925070000000233,
+    "computeMs": 16.923997,
+    "serviceMs": 16.923997
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 11.594028999999864,
+    "computeMs": 4.45414400100708,
+    "serviceMs": 4.675285
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 9.258520999999746,
+    "computeMs": 2.032480001449585,
+    "serviceMs": 2.240218
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 23.566109000000324,
+    "computeMs": 16.604336,
+    "serviceMs": 16.604336
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 19.63645600000018,
+    "computeMs": 12.710682,
+    "serviceMs": 12.710682
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 9.86416300000019,
+    "computeMs": 2.739840030670166,
+    "serviceMs": 2.9539
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 9.302010999999766,
+    "computeMs": 2.259615898132324,
+    "serviceMs": 2.467408
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 17.016026999999667,
+    "computeMs": 10.173084,
+    "serviceMs": 10.173084
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 17.076728000000003,
+    "computeMs": 10.176154,
+    "serviceMs": 10.176154
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 11.437917999999627,
+    "computeMs": 4.371647834777832,
+    "serviceMs": 4.574635
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 9.193901000000551,
+    "computeMs": 2.1760001182556152,
+    "serviceMs": 2.372148
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 17.140558000000055,
+    "computeMs": 10.170555,
+    "serviceMs": 10.170555
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 17.050266000000192,
+    "computeMs": 10.168844,
+    "serviceMs": 10.168844
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 10.251374999999825,
+    "computeMs": 3.2056000232696533,
+    "serviceMs": 3.414631
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 9.276851000000534,
+    "computeMs": 2.2253119945526123,
+    "serviceMs": 2.412108
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 17.103816999999253,
+    "computeMs": 10.179154,
+    "serviceMs": 10.179154
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 17.061087000000043,
+    "computeMs": 10.174234,
+    "serviceMs": 10.174234
+  },
+  {
+    "population": 8192,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 11.507658999999876,
+    "computeMs": 4.357696056365967,
+    "serviceMs": 4.585326
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 157.05182800000057,
+    "computeMs": 102.506435,
+    "serviceMs": 102.506435
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 79.33887799999957,
+    "computeMs": 1.530176043510437,
+    "serviceMs": 2.9765
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 59.36362000000008,
+    "computeMs": 1.1208319664001465,
+    "serviceMs": 2.627159
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 153.27251700000033,
+    "computeMs": 96.029064,
+    "serviceMs": 96.029064
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 136.90844300000026,
+    "computeMs": 81.323995,
+    "serviceMs": 81.323995
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 61.923149000000194,
+    "computeMs": 2.505824089050293,
+    "serviceMs": 3.961093
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 58.56612700000005,
+    "computeMs": 1.0751680135726929,
+    "serviceMs": 2.503389
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 161.07556400000067,
+    "computeMs": 104.776194,
+    "serviceMs": 104.776194
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 147.88433900000018,
+    "computeMs": 90.950597,
+    "serviceMs": 90.950597
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 63.02842299999975,
+    "computeMs": 0.9645439982414246,
+    "serviceMs": 2.400448
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 58.883498999999574,
+    "computeMs": 1.255776047706604,
+    "serviceMs": 2.706289
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 161.58350599999994,
+    "computeMs": 105.718808,
+    "serviceMs": 105.718808
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 147.8491409999997,
+    "computeMs": 91.74642,
+    "serviceMs": 91.74642
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 60.05604399999993,
+    "computeMs": 0.8620799779891968,
+    "serviceMs": 2.450988
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 68.49110199999996,
+    "computeMs": 1.608512043952942,
+    "serviceMs": 3.0601
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 136.2281609999991,
+    "computeMs": 81.331885,
+    "serviceMs": 81.331885
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 137.55419599999914,
+    "computeMs": 81.372436,
+    "serviceMs": 81.372436
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 596,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 61.03851699999905,
+    "computeMs": 2.159327983856201,
+    "serviceMs": 3.650273
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 160.007474,
+    "computeMs": 103.815263,
+    "serviceMs": 103.815263
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 59.88143399999899,
+    "computeMs": 2.329119920730591,
+    "serviceMs": 3.751523
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 59.76566300000013,
+    "computeMs": 2.2443199157714844,
+    "serviceMs": 3.674992
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 162.64023499999894,
+    "computeMs": 106.520394,
+    "serviceMs": 106.520394
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 149.05620799999997,
+    "computeMs": 90.99997,
+    "serviceMs": 90.99997
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 58.36301000000094,
+    "computeMs": 0.6268159747123718,
+    "serviceMs": 2.031137
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 58.36400799999865,
+    "computeMs": 1.1435519456863403,
+    "serviceMs": 2.564309
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 160.19881700000042,
+    "computeMs": 104.466657,
+    "serviceMs": 104.466657
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 150.90891399999964,
+    "computeMs": 91.482051,
+    "serviceMs": 91.482051
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 82.16661100000056,
+    "computeMs": 4.225664138793945,
+    "serviceMs": 5.671739
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 57.89840700000059,
+    "computeMs": 0.39081600308418274,
+    "serviceMs": 1.812156
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 160.4559879999997,
+    "computeMs": 104.967409,
+    "serviceMs": 104.967409
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 137.95226199999888,
+    "computeMs": 81.642219,
+    "serviceMs": 81.642219
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 58.87504199999967,
+    "computeMs": 0.40563198924064636,
+    "serviceMs": 1.858097
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 59.1773119999998,
+    "computeMs": 1.8018560409545898,
+    "serviceMs": 3.20992
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 160.0152080000007,
+    "computeMs": 104.156366,
+    "serviceMs": 104.156366
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 147.46655499999906,
+    "computeMs": 91.242772,
+    "serviceMs": 91.242772
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 697,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 73.89622299999974,
+    "computeMs": 1.9355839490890503,
+    "serviceMs": 3.379451
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cpu",
+    "wallMs": 154.41106000000036,
+    "computeMs": 98.085007,
+    "serviceMs": 98.085007
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 0,
+    "backend": "cuda",
+    "wallMs": 71.5189160000009,
+    "computeMs": 2.637279987335205,
+    "serviceMs": 4.106664
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cuda",
+    "wallMs": 59.18904300000031,
+    "computeMs": 1.980288028717041,
+    "serviceMs": 3.392602
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 1,
+    "backend": "cpu",
+    "wallMs": 136.1838880000014,
+    "computeMs": 81.3465,
+    "serviceMs": 81.3465
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cpu",
+    "wallMs": 136.74856200000067,
+    "computeMs": 81.337581,
+    "serviceMs": 81.337581
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 2,
+    "backend": "cuda",
+    "wallMs": 61.868162999999186,
+    "computeMs": 4.2699198722839355,
+    "serviceMs": 5.719959
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cuda",
+    "wallMs": 59.85129600000073,
+    "computeMs": 1.3225280046463013,
+    "serviceMs": 2.76834
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 3,
+    "backend": "cpu",
+    "wallMs": 154.05668100000003,
+    "computeMs": 98.55568,
+    "serviceMs": 98.55568
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cpu",
+    "wallMs": 136.38442000000032,
+    "computeMs": 81.34828,
+    "serviceMs": 81.34828
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 4,
+    "backend": "cuda",
+    "wallMs": 60.716088999999556,
+    "computeMs": 2.984800100326538,
+    "serviceMs": 4.434355
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cuda",
+    "wallMs": 58.0580000000009,
+    "computeMs": 0.6860160231590271,
+    "serviceMs": 2.124248
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 5,
+    "backend": "cpu",
+    "wallMs": 160.94225499999993,
+    "computeMs": 104.56073,
+    "serviceMs": 104.56073
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cpu",
+    "wallMs": 137.52951399999984,
+    "computeMs": 81.32616,
+    "serviceMs": 81.32616
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 6,
+    "backend": "cuda",
+    "wallMs": 63.08623799999987,
+    "computeMs": 4.4813761711120605,
+    "serviceMs": 5.90117
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cuda",
+    "wallMs": 59.312574999999924,
+    "computeMs": 2.449023962020874,
+    "serviceMs": 3.866914
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 7,
+    "backend": "cpu",
+    "wallMs": 136.18592100000023,
+    "computeMs": 81.303161,
+    "serviceMs": 81.303161
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cpu",
+    "wallMs": 135.96910000000025,
+    "computeMs": 81.345211,
+    "serviceMs": 81.345211
+  },
+  {
+    "population": 65536,
+    "horizon": 48,
+    "seed": 798,
+    "repeat": 8,
+    "backend": "cuda",
+    "wallMs": 65.62497699999949,
+    "computeMs": 3.8114559650421143,
+    "serviceMs": 5.325878
+  }
+]

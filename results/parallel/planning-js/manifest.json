@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "dataOrigin": "measured_analytic_simulation",
+  "description": "Actual executions of the included LatentNav-2D analytic simulator. No pretrained visual world model, real robot, or external benchmark was evaluated.",
+  "timestampUTC": "2026-12-02T09:04:53.624Z",
+  "config": {
+    "seed": 596,
+    "episodesPerScenario": 3,
+    "maxSteps": 45,
+    "scenarios": [
+      "open",
+      "gate",
+      "clutter"
+    ],
+    "methods": [
+      "fixed-small",
+      "fixed-large",
+      "adaptive",
+      "action-only",
+      "gain-only"
+    ],
+    "environment": "LatentNav-2D analytic proxy",
+    "backend": "js",
+    "goalTolerance": 0.075
+  },
+  "plannerDefaults": {
+    "horizon": 12,
+    "eliteFraction": 0.12,
+    "smoothing": 0.2,
+    "minStd": 0.08,
+    "minIterations": 3,
+    "patience": 2,
+    "actionThreshold": 0.14,
+    "gainThreshold": 0.025,
+    "useAction": true,
+    "useGain": true
+  },
+  "presets": {
+    "fixed-small": {
+      "label": "Fixed · small",
+      "population": 96,
+      "maxIterations": 3,
+      "adaptive": false
+    },
+    "fixed-large": {
+      "label": "Fixed · large",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": false
+    },
+    "adaptive": {
+      "label": "Adaptive",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true
+    },
+    "action-only": {
+      "label": "Action-only stop",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true,
+      "useGain": false
+    },
+    "gain-only": {
+      "label": "Gain-only stop",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true,
+      "useAction": false
+    }
+  },
+  "platform": {
+    "os": "linux",
+    "architecture": "x64",
+    "cpu": "AMD EPYC 9654 96-Core Processor",
+    "node": "v22.22.1",
+    "cudaVisibleDevices": null,
+    "gpu": null
+  },
+  "elapsedSeconds": 8.227564747,
+  "episodeRows": 45,
+  "planningRows": 527,
+  "sourceSHA256": {
+    "src/random.js": "4572a3f82d26726a6dd4278d284ea7084326fa585442c1c44b1f71fad3618c88",
+    "src/world.js": "cce54ef7a08844a3deec7c80a730284a02c1cef228533fa0bf942d44b5af27e0",
+    "src/planner.js": "f97bc1227f164da001305fe7497526b23939a5d91095c4e1370dc1859112e1fc",
+    "src/native.js": "93e8bc964c443c4c9aa55b60ee01cd14c8d46a4b5afd4c86d3fbfdb0ea7f5d1d",
+    "native/rollout.cu": "0cbcdd0562a1f5f1051742077760053f104dcbe9bce2f26e943b585144a59ee6",
+    "tools/build_cuda.sh": "2a4d0221e3c3898c9b32a0ff2a3fa4c9fb9b4f264fa95da8a89aa74ae4d23f65",
+    "tools/run_benchmark.mjs": "71d46a91ebf6cf34ea748d7bb79ca250a6523c8d6c9a1302ff53178d7e838c2c",
+    "configs/benchmark.json": "067d79faba33bd3d2b7d1ae35f752a14c3c4d58318fac385e6fb61b856aab6f9"
+  }
+}

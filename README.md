@@ -1,165 +1,166 @@
 <div align="center">
 
-# Adaptive Parallel Planning with Visual World Models
+# GPU-Parallel World-Model Planning
 
-**When is another imagined future worth the computation?**
+**How much does parallel trajectory evaluation accelerate a planner?**
 
-CSCI 596 · Scientific Computing and Visualization · Research Proposal & Prototype
+CSCI 596 · Scientific Computing and Visualization · CUDA implementation & experiments
 
-[Overview](#overview) · [Framework](#framework) · [Results](#results) · [Reproduce](#reproduce) · [Research plan](docs/PROPOSAL.md)
+[Parallel design](#parallel-design) · [Measured results](#measured-results) · [Reproduce](#reproduce) · [Project plan](docs/PROPOSAL.md)
 
 </div>
 
-![Project concept: observation, multiple imagined futures, and goal-directed action](assets/overview.png)
+This project studies **candidate-level GPU parallelism in model-predictive planning**. A cross-entropy method (CEM) planner samples action sequences, predicts their costs, refines the sampling distribution, and executes the first action of the best sequence. Candidate trajectories within a round are independent, making their evaluation a natural GPU workload.
 
-## Overview
+The implementation includes a CUDA rollout kernel, a matching single-thread native CPU baseline, a persistent Node.js/native bridge, batch-scaling experiments, and closed-loop planning experiments. Adaptive stopping remains an optional way to reduce sequential optimization rounds; **parallel efficiency and end-to-end latency are the central questions**.
 
-A world-model planner searches over possible action sequences, predicts their consequences, and executes the first action of the best plan. The computational cost grows with the number of candidate sequences, rollout horizon, and optimization rounds. Yet different decisions may require very different amounts of search.
+> **Scope:** all measurements use the supplied **LatentNav-2D analytic navigation model**, which observes 2D positions directly. No learned visual world model, pretrained network, or robot was evaluated. GPU results below were actually measured on a **shared NVIDIA H200**. Other workloads were active throughout; these are small reproducibility experiments, not isolated hardware benchmarks.
 
-This project investigates **decision-aware computation allocation**: continue planning while the selected action is changing or the predicted objective is improving, then stop once both signals stabilize. The research goal is to improve the trade-off between closed-loop task success and planning cost under a frozen visual world model.
+## Parallel design
 
-The repository includes a working CEM planner, a two-signal stopping rule, a CPU rollout model, an optional WebGPU rollout kernel, reproducible experiment logs, and a research plan for transferring the method to learned visual dynamics.
+```mermaid
+flowchart LR
+    A[State and goal] --> B[CPU: sample N action sequences]
+    B --> C[Transfer candidates to GPU]
+    C --> D[CUDA: N independent trajectory threads]
+    D --> E[Return N costs]
+    E --> F[CPU: elite selection and distribution update]
+    F -->|Next CEM round| B
+    F -->|Budget or stopping rule| G[Execute first action and replan]
+```
 
-> **Experiment scope.** The included numbers are actual runs of the supplied **LatentNav-2D analytic navigation simulator**, not measurements from DINO-WM, RoboJEPA, Push-T, or a real robot. The current model observes 2D positions directly. A learned visual encoder/predictor is part of the proposed next stage. The supplied benchmark ran on CPU; no GPU speedup is claimed.
+- **Parallel axis:** one CUDA thread per candidate trajectory; 128 threads per block, with a bounds check for partial blocks.
+- **Sequential axes:** the prediction horizon inside each trajectory, CEM refinement rounds, and closed-loop control actions.
+- **Shared objective:** CPU and CUDA call the same float32 scoring function, including swept segment–circle collision detection, goal distance, and action penalties. Compilation disables fused multiply-add contraction and does not enable fast math.
+- **Data flow:** a persistent native worker receives state, goal, obstacles, and a candidate-major action array. GPU buffers grow on demand and are reused. Each score call uploads inputs and synchronously returns all costs.
+- **Remaining CPU work:** candidate generation, elite sorting, distribution updates, stopping checks, and IPC. This implementation does not claim to run the entire planner on GPU.
 
-## Planning in action
+For population `N`, horizon `H`, and `K` obstacles, rollout work is `O(N × H × K)` for nonempty obstacle sets (`O(N × H)` without obstacles). The action buffer contains `2 × N × H` float32 values. A CUDA thread processes its own `H` steps in order. The existing candidate-major layout is simple but produces strided accesses across neighboring threads; a time-major layout is a useful next optimization.
 
-![Recorded adaptive planning trajectories in a narrow passage and a cluttered field](assets/planning.gif)
+The scoring contract remains:
 
-*Recorded trajectories from the first benchmark episode in two scenes. Green lines show candidate futures, gold shows the selected plan, white shows the executed path, and the green ring marks the goal. The controller executes one action and replans.*
+```js
+await model.score(state, flatActions, population, horizon, scene);
+// Returns one finite cost per candidate.
+```
 
-## Framework
+`AnalyticWorldModel` runs directly in JavaScript. `NativeWorldModel('cpu')` and `NativeWorldModel('cuda')` use the native worker. The original browser WebGPU implementation is retained as an experimental backend and was not used for these measurements.
 
-![Adaptive planner framework with the refinement loop](assets/framework.png)
+## Measured results
 
-1. **Observe:** obtain the current state and goal representation.
-2. **Sample:** draw temporally correlated candidate action sequences from a Gaussian distribution.
-3. **Roll out:** evaluate all candidates using the same dynamics model and goal objective.
-4. **Refine:** fit the sampling distribution to the elite candidates and preserve the incumbent plan.
-5. **Stop or continue:** execute the next action when the stopping conditions persist, or use the remaining search budget.
+### Batch scaling
 
-All compared policies use the same objective, dynamics, elite fraction, correlated noise, and shifted warm start. Fixed-large and Adaptive also use the same population and maximum iteration budget.
+Measured on **2026-12-02**, with an AMD EPYC 9654 host, NVIDIA H200, CUDA toolkit 12.8, driver 570.195.03, and Node.js 22.22.1. Physical GPU 7 was selected using `CUDA_VISIBLE_DEVICES=7`. GPU utilization was approximately 95–100% from concurrent workloads around the experiment; exact before/after snapshots are in the manifest.
 
-### Decision-level stopping
+The experiment sweeps **4 populations × 2 horizons × 3 seeds** in the cluttered scene. Each shape/seed has 3 unrecorded warm-up calls per backend and 9 measured calls per backend, with CPU/GPU order alternating across repeats: **432 timed calls total**. Each shape uses the median of 27 samples per backend. Actions are generated once per seed and reused for timing.
 
-Let $a_0^{(k)}$ be the first action in the best plan after iteration $k$, and $J_k$ its best-so-far predicted cost. We track:
+Three timing boundaries are recorded:
 
-$$d_k=\lVert a_0^{(k)}-a_0^{(k-1)}\rVert_2,\qquad
- g_k=\frac{\max(0,J_{k-1}-J_k)}{\max(|J_{k-1}|,10^{-6})}.$$
+1. **Compute:** a monotonic host clock for the serial CPU loop; CUDA events around the GPU kernel. Event timing can still be affected by shared-GPU scheduling.
+2. **Native service:** compute plus synchronous host/device transfers for CUDA; excludes capacity growth and worker-side request decoding.
+3. **Full scoring call:** JavaScript wall time including validation, packing, IPC, native processing, transfers, and cost decoding. This is not a complete CEM planning call.
 
-Stop when $d_k<\epsilon_a$ and $g_k<\epsilon_J$ hold for a patience window, after a minimum number of iterations. Otherwise continue to the hard budget cap. The first iteration has no previous decision and cannot trigger convergence.
+| Candidates | Horizon | CPU compute | CUDA compute | CPU full call | CUDA full call | Full-call speedup |
+|---:|---:|---:|---:|---:|---:|---:|
+| 192 | 12 | 0.150 ms | 0.013 ms | 0.453 ms | 4.158 ms | 0.11× |
+| 1,024 | 12 | 0.796 ms | 1.467 ms | 1.523 ms | 2.438 ms | 0.62× |
+| 8,192 | 12 | 6.927 ms | 1.775 ms | 10.730 ms | 5.757 ms | 1.86× |
+| 65,536 | 12 | 21.620 ms | 3.187 ms | 35.876 ms | 18.247 ms | 1.97× |
+| 192 | 48 | 0.596 ms | 3.592 ms | 0.834 ms | 3.877 ms | 0.22× |
+| 1,024 | 48 | 1.254 ms | 3.760 ms | 2.226 ms | 4.738 ms | 0.47× |
+| 8,192 | 48 | 10.175 ms | 2.348 ms | 17.074 ms | 9.302 ms | 1.84× |
+| 65,536 | 48 | 91.482 ms | 1.802 ms | 149.056 ms | 59.881 ms | 2.49× |
 
-| Parameter | Default |
-|---|---:|
-| Prediction horizon | 12 actions |
-| Adaptive / fixed-large population | 192 |
-| Fixed-small population | 96 |
-| Maximum iterations | 8 |
-| Fixed-small iterations | 3 |
-| Minimum adaptive iterations | 3 |
-| Patience | 2 consecutive comparisons |
-| Action-change threshold | 0.14 |
-| Relative-improvement threshold | 0.025 |
-| Elite fraction | 0.12 |
+Speedup is the CPU median divided by the CUDA median; values below 1 mean CUDA was slower. The baseline is one native CPU thread, not an optimized multicore implementation. The nonmonotonic GPU timings reflect an uncontrolled shared device and should not be interpreted as a clean hardware scaling curve.
 
-**Why two signals?** An action can stop changing while the search continues improving the remainder of the trajectory. Conversely, the best cost can plateau while competing actions still switch. Neither signal guarantees model correctness; the evaluation must measure executed task success.
+![Measured CPU and CUDA rollout scaling](assets/parallel-scaling.png)
 
-### Parallel computation
+At 65,536 candidates and horizon 48, the observed **compute speedup is 50.77×**, **transfer-inclusive native-service speedup is 28.50×**, and **full scoring-call speedup is 2.49×**. This gap shows why a fast kernel alone is insufficient. At 192 candidates, launch, transfer, scheduling, and bridge overhead outweigh the benefit.
 
-Candidate trajectories are independent within one CEM round. `src/rollout.wgsl` assigns one WebGPU invocation to each candidate, with 64 invocations per workgroup. Time steps within one trajectory remain sequential. `src/gpu.js` provides buffer management and readback through the same scoring interface as the CPU model.
+**Correctness:** all candidate costs in the scaling sweep matched exactly between the native CPU and CUDA implementations in this run (maximum absolute difference: 0). The runner checks absolute/relative tolerances and aborts on a mismatch. Separate tests compare both native backends to the original JavaScript scorer, exercise partial blocks and multiple horizons, and check a swept collision case. Exact agreement on these inputs is not a guarantee for every floating-point boundary case.
 
-The GPU path is an optional implementation and has not been validated on hardware in this release. Small workloads may be dominated by dispatch and readback overhead. CPU timing results below must not be interpreted as GPU timings.
+Raw data: [samples](results/parallel/samples.json), [summary](results/parallel/summary.json), [configuration](configs/parallel.json), [hardware and source hashes](results/parallel/manifest.json).
 
-## Results
+### Complete planning calls
 
-The included run evaluates **3 scenes × 30 paired seeds × 5 policies = 450 episodes**. Each episode permits at most 45 control actions. A run succeeds when its final distance to the goal falls below 0.075. Method execution order rotates across episodes to reduce systematic timing bias. An unrecorded warm-up precedes measurement.
+A separate smoke experiment uses **3 scenes × 3 paired seeds × 5 policies × 3 backends = 135 episodes**. Each backend ran 45 episodes and succeeded in all 45. The small sample and easy scenes verify integration; they do not establish a general success-rate advantage. The following values include sampling, all CEM rounds, scoring, selection, and stopping checks.
 
-| Policy | Success | Rollouts / call | Iterations / call | CPU latency / call |
-|---|---:|---:|---:|---:|
-| Fixed-small | 100.0% | 288.0 | 3.00 | 0.322 ms |
-| Fixed-large | 100.0% | 1536.0 | 8.00 | 1.702 ms |
-| Adaptive | 100.0% | 885.9 | 4.61 | 0.978 ms |
-| Action-only stopping | 100.0% | 777.1 | 4.05 | 0.863 ms |
-| Gain-only stopping | 100.0% | 853.6 | 4.45 | 0.938 ms |
+| Policy | Candidates / round | Mean rounds | JavaScript CPU | Native CPU bridge | CUDA bridge |
+|---|---:|---:|---:|---:|---:|
+| Fixed-small | 96 | 3.00 | 0.566 ms | 0.687 ms | 13.365 ms |
+| Fixed-large | 192 | 8.00 | 2.196 ms | 2.980 ms | 36.740 ms |
+| Adaptive | 192 | 4.66 | 1.432 ms | 2.009 ms | 19.987 ms |
+| Action-only stopping | 192 | 4.14 | 1.269 ms | 1.714 ms | 18.525 ms |
+| Gain-only stopping | 192 | 4.35 | 1.334 ms | 1.791 ms | 19.469 ms |
 
-Adaptive uses **42.3% fewer candidate rollouts per planning call than Fixed-large** in this run. This is a descriptive result for the included proxy, not a general performance guarantee.
+These are **mean complete planning-call latencies**, unlike the median scoring-call timings above. Backend runs were separate; method order rotates within each run. Host and GPU load were not controlled, so ratios are descriptive.
 
-### Computation and latency
+The GPU version is **slower for the current small planning populations**. Adaptive stopping reduces the mean number of CUDA rounds from 8 to 4.66, but does not remove transfer or IPC overhead. Fixed-small remains the cheapest successful policy on these easy tasks. Moving sampling and elite updates onto the device, batching independent environments, or using a more expensive learned dynamics model are plausible next experiments, not demonstrated improvements.
 
-| Search budget | CPU planning latency |
-|:---:|:---:|
-| ![Mean rollout budget by scene](assets/compute.png) | ![Measured latency distribution](assets/latency.png) |
-
-*Budget bars average over planning calls. Latency curves are empirical CDFs; their display ends at the largest method-specific 99th percentile. Raw tail measurements remain in `results/planning_steps.csv`. Timings depend on host hardware, load, and JavaScript JIT behavior.*
-
-### Stopping-rule ablations
-
-![Stopping-rule ablation comparing average optimization iterations](assets/ablation.png)
-
-**Interpretation.** Every policy solves all 90 episodes assigned to it. Fixed-small is the cheapest successful baseline on these easy tasks. The study therefore verifies the stopping mechanism and its computational effect; it does **not** establish that adaptive search outperforms a tuned small fixed budget. The two-signal rule also spends more compute than either single-signal ablation, without an observed success benefit here.
-
-**What remains unresolved.** Difficult scenes, learned-model errors, and stochastic execution may change this trade-off. Success-rate comparisons require more challenging held-out tasks, multiple seeds, uncertainty estimates, and matched total-compute or wall-clock evaluations. Lower predicted cost alone is insufficient evidence of better control.
+Each backend directory contains episode outcomes, every planning call, captured trajectories, summaries, and a manifest: [JavaScript](results/parallel/planning-js/), [native CPU](results/parallel/planning-cpu/), [CUDA](results/parallel/planning-cuda/).
 
 ## Reproduce
 
-The planner and benchmark require **Node.js 18+** with no npm dependencies. Plotting requires Python 3.10+, Pillow, and ReportLab.
+Requirements: Linux on a little-endian host, Node.js 18+, a C++17-capable CUDA toolkit (`nvcc`), and an NVIDIA GPU compatible with the selected architecture. The default build includes `compute_80` PTX for Ampere or newer GPUs. No npm packages are needed for the planner or experiments.
 
 ```bash
-# From this repository directory
-node --test tests/planner.test.mjs
-node tools/run_benchmark.mjs
+git clone https://github.com/RayJiazy/adaptive-wm-planning.git
+cd adaptive-wm-planning
 
-# Rebuild the vector figures and trajectory animation
+# Build the persistent CPU/CUDA worker.
+npm run build:cuda
+# Optional architecture override, e.g. for H200:
+# CUDA_ARCH=sm_90 npm run build:cuda
+
+# Original CPU tests plus worker failure handling; hardware checks are opt-in.
+npm test
+CUDA_VISIBLE_DEVICES=0 npm run test:cuda
+
+# Batch-scaling experiment; use a new output directory to preserve included data.
+CUDA_VISIBLE_DEVICES=0 node tools/benchmark_parallel.mjs --out results/quick-scaling
+
+# Same small closed-loop experiment on all three backends.
+node tools/run_benchmark.mjs --backend js --episodes 3 --out results/quick-js
+node tools/run_benchmark.mjs --backend cpu --episodes 3 --out results/quick-cpu
+CUDA_VISIBLE_DEVICES=0 node tools/run_benchmark.mjs --backend cuda --episodes 3 --out results/quick-cuda
+
+# Plot the checked-in scaling measurements.
 python3 -m pip install -r requirements.txt
-python3 tools/plot_results.py
+python3 tools/plot_parallel.py
+# Or plot a fresh run:
+# python3 tools/plot_parallel.py --results results/quick-scaling --out assets/quick-scaling
 ```
 
-The plotting script writes SVG and PDF figures, a trajectory PNG, and the GIF. The README uses PNG copies of the vector figures for broad renderer compatibility. To refresh those PNG copies, install Sharp and run:
+Select an available GPU on your machine. To reproduce the recorded device selection on the original host, use `CUDA_VISIBLE_DEVICES=7`. A missing executable or CUDA failure is reported as an error; there is no silent CPU fallback. `--backend js` works without a CUDA installation.
 
-```bash
-npm install --no-save sharp
-node tools/rasterize.mjs
-```
-
-For a quick run without overwriting the included experiment:
-
-```bash
-node tools/run_benchmark.mjs --episodes 3 --seed 596 --out results/quick
-```
-
-`results/manifest.json` records the hardware, Node version, seed, full settings, row counts, runtime, and SHA-256 hashes of experiment source files. Deterministic trajectory outcomes are reproducible for a fixed implementation; wall-clock timings are not expected to match exactly.
+`npm run benchmark` writes the scaling run to `results/parallel`. `npm run benchmark:planning` retains the original JavaScript CPU experiment defaults. Manifests record source SHA-256 hashes, seeds, hardware, and timing settings. Fixed inputs are reproducible; timings on a shared machine will vary.
 
 ## Repository guide
 
-| Path | Contents |
+| Path | Purpose |
 |---|---|
-| `README.md` | Project explanation, figures, and measured proxy results |
-| `docs/PROPOSAL.md` | Research goals, evaluation plan, milestones, and limitations |
-| `src/planner.js` | CEM planning, warm starts, and adaptive stopping |
-| `src/world.js` | Analytic dynamics, collision handling, and scoring interface |
-| `src/gpu.js`, `src/rollout.wgsl` | Optional parallel WebGPU rollout backend |
-| `configs/benchmark.json` | Recorded benchmark configuration |
-| `tools/run_benchmark.mjs` | Seeded experiment runner and provenance capture |
-| `tools/plot_results.py` | Data-driven vector plots and trajectory animation |
-| `results/episodes.csv` | Episode outcomes, final distances, collisions, compute totals |
-| `results/planning_steps.csv` | Every planning call, stopping reason, budget, and latency |
-| `results/trajectories.json` | Recorded paths and candidate trajectories |
-| `assets/` | README figures, PDF/SVG originals, and animation |
-| `tests/` | Determinism, budget, stopping, collision, and control checks |
+| `native/rollout.cu` | Shared CPU/CUDA objective, CUDA kernel, persistent binary worker |
+| `src/native.js` | Scoring adapter, worker lifecycle, validation and timing metadata |
+| `src/planner.js` | CEM, warm starts, fixed budgets and adaptive stopping |
+| `src/world.js` | JavaScript reference model and closed-loop simulator |
+| `src/gpu.js`, `src/rollout.wgsl` | Original experimental browser WebGPU backend |
+| `tools/build_cuda.sh` | Reproducible native build without fast math |
+| `tools/benchmark_parallel.mjs` | Paired inputs, numerical checks and timing sweep |
+| `tools/run_benchmark.mjs` | Closed-loop runner with `js`, `cpu`, `cuda` backends |
+| `tools/plot_parallel.py` | Data-driven PNG, SVG and PDF scaling figure |
+| `configs/parallel.json` | Populations, horizons, seeds, warm-up and repetitions |
+| `results/parallel/` | New measured GPU/CPU results and provenance |
+| `tests/` | Planning behavior, scoring parity and worker failure tests |
+| `docs/PROPOSAL.md` | Parallel-computing project plan and limitations |
 
-## Research direction
+The original 450-episode CPU experiment remains in the top level of `results/`; the original visualizations and plotting scripts are retained as historical artifacts. They are not evidence for the new GPU measurements. The repository name is retained so existing links continue to work.
 
-The next stage uses a frozen visual world model and evaluates the same decision rule on goal-conditioned manipulation and navigation. The main hypothesis is that **the usefulness of additional search varies across states, and observable decision stability can help allocate computation**. The contribution must be established against both tuned fixed budgets and existing efficient optimizers such as iCEM; adaptive stopping is not assumed to be novel by itself.
+## Next experiments
 
-See the [full proposal](docs/PROPOSAL.md) for the experimental design and schedule.
+1. Measure on an idle device, interleave repeated backend runs, and report uncertainty before making hardware-performance claims.
+2. Compare candidate-major and time-major layouts; measure memory access and branch divergence around obstacles.
+3. Keep sampling, scoring, elite selection, and distribution updates resident on the GPU to reduce the serial fraction and data movement.
+4. Batch multiple independent environments and compare to a multicore CPU baseline at matched workloads.
+5. Replace analytic dynamics with a frozen learned world model while retaining paired-input checks and end-to-end timing.
 
-## References
-
-- Zhou et al. **DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning.** [Project](https://dino-wm.github.io/) · [Paper](https://arxiv.org/abs/2411.04983)
-- Pinneri et al. **Sample-efficient Cross-Entropy Method for Real-time Planning.** CoRL 2020. [Paper](https://proceedings.mlr.press/v155/pinneri21a.html)
-- **JEPA-WMs:** official code, datasets, and pretrained world models. [Repository](https://github.com/facebookresearch/jepa-wms)
-- **RoboJEPA: Scaling Robotic Latent World Models.** [Project](https://robojepa.github.io/)
-
-## Acknowledgements
-
-Repository presentation was inspired by the structure of [Vanshika Gahlawat's CSCI 596 project](https://github.com/VanshikaGahlawat/CSCI-596-Final-Project). Its fluid-simulation code, images, and results were not reused. This prototype and documentation were developed with AI assistance; all included quantitative results are traceable to the supplied experiment runner.
+This prototype was developed with AI assistance. All new numerical claims are traceable to the checked-in runners and raw measurements.
