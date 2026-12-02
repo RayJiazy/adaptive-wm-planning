@@ -29,7 +29,7 @@ for ax, horizon in zip(axes, sorted({row["horizon"] for row in rows})):
     ax.set_xticks(x, [f"{n:,}" for n in x])
     ax.grid(alpha=0.18, which="both")
 axes[0].legend(fontsize=9)
-fig.suptitle("Parallel rollout scaling on a shared NVIDIA H200", fontsize=15)
+fig.suptitle("Serial and parallel rollout scaling", fontsize=15)
 args.out.parent.mkdir(parents=True, exist_ok=True)
 for suffix in (".png", ".svg", ".pdf"):
     fig.savefig(args.out.with_suffix(suffix), dpi=180)

@@ -1,33 +1,38 @@
 <div align="center">
 
-# GPU-Parallel World-Model Planning
+# Parallel World-Model Planning
 
 **How much does parallel trajectory evaluation accelerate a planner?**
 
-CSCI 596 · Scientific Computing and Visualization · CUDA implementation & experiments
+CSCI 596 · Scientific Computing and Visualization · Parallel planning & experiments
 
-[Parallel design](#parallel-design) · [Measured results](#measured-results) · [Reproduce](#reproduce) · [Project plan](docs/PROPOSAL.md)
+[Visualization](#serial-vs-parallel) · [Framework](#parallel-design) · [Measured results](#measured-results) · [Reproduce](#reproduce)
 
 </div>
 
-This project studies **candidate-level GPU parallelism in model-predictive planning**. A cross-entropy method (CEM) planner samples action sequences, predicts their costs, refines the sampling distribution, and executes the first action of the best sequence. Candidate trajectories within a round are independent, making their evaluation a natural GPU workload.
+This project studies **parallel candidate evaluation in model-predictive planning**. A cross-entropy method (CEM) planner samples action sequences, predicts their costs, refines the sampling distribution, and executes the first action of the best sequence. Candidate trajectories within a round are independent: they can be evaluated one at a time or together.
 
-The implementation includes a CUDA rollout kernel, a matching single-thread native CPU baseline, a persistent Node.js/native bridge, batch-scaling experiments, and closed-loop planning experiments. Adaptive stopping remains an optional way to reduce sequential optimization rounds; **parallel efficiency and end-to-end latency are the central questions**.
+The implementation compares serial and parallel rollout evaluation, with batch-scaling experiments and closed-loop navigation. Adaptive stopping remains an optional way to reduce sequential optimization rounds; **parallel efficiency and end-to-end latency are the central questions**.
 
-> **Scope:** all measurements use the supplied **LatentNav-2D analytic navigation model**, which observes 2D positions directly. No learned visual world model, pretrained network, or robot was evaluated. GPU results below were actually measured on a **shared NVIDIA H200**. Other workloads were active throughout; these are small reproducibility experiments, not isolated hardware benchmarks.
+> **Scope:** all measurements use the supplied **LatentNav-2D analytic navigation model**, which observes 2D positions directly. No learned visual world model, pretrained network, or robot was evaluated. Hardware and measurement conditions are documented with the results.
+
+## Serial vs parallel
+
+![The same candidate trajectories evaluated one at a time on the left and together on the right](assets/serial-parallel.gif)
+
+[View a still frame](assets/serial-parallel-preview.png)
+
+**Same futures, different execution order.** The left panel evaluates one candidate at a time; the right advances all eight candidates together. Each trajectory still unfolds step by step. The paths come from the recorded first CEM round in the cluttered scene; the progress bars show how many of their rollout steps have been evaluated. This is an illustrative schedule, not a measured speedup or a hardware recording. Real latency includes transfers, synchronization, and the rest of the planner.
+
+### Planning in action
+
+![Recorded serial and parallel planners navigating the cluttered scene](assets/parallel-planning.gif)
+
+The native CPU and CUDA runs replay at the **same control step**, showing candidate futures in teal, the selected plan in gold, and the executed path in white. Both use the recorded adaptive-policy episode in the cluttered scene. Matching playback speed helps compare behavior; it does not imply equal runtime. Source trajectories: [serial](results/parallel/planning-cpu/trajectories.json) and [parallel](results/parallel/planning-cuda/trajectories.json).
 
 ## Parallel design
 
-```mermaid
-flowchart LR
-    A[State and goal] --> B[CPU: sample N action sequences]
-    B --> C[Transfer candidates to GPU]
-    C --> D[CUDA: N independent trajectory threads]
-    D --> E[Return N costs]
-    E --> F[CPU: elite selection and distribution update]
-    F -->|Next CEM round| B
-    F -->|Budget or stopping rule| G[Execute first action and replan]
-```
+![Compact two-row planning framework: observe, sample, parallel rollouts, refine, check, and act](assets/parallel-framework.png)
 
 - **Parallel axis:** one CUDA thread per candidate trajectory; 128 threads per block, with a bounds check for partial blocks.
 - **Sequential axes:** the prediction horizon inside each trajectory, CEM refinement rounds, and closed-loop control actions.
@@ -127,6 +132,8 @@ CUDA_VISIBLE_DEVICES=0 node tools/run_benchmark.mjs --backend cuda --episodes 3 
 # Plot the checked-in scaling measurements.
 python3 -m pip install -r requirements.txt
 python3 tools/plot_parallel.py
+# Rebuild the framework and both trajectory animations from the recorded runs.
+python3 tools/render_planning_visuals.py
 # Or plot a fresh run:
 # python3 tools/plot_parallel.py --results results/quick-scaling --out assets/quick-scaling
 ```
@@ -148,6 +155,7 @@ Select an available GPU on your machine. To reproduce the recorded device select
 | `tools/benchmark_parallel.mjs` | Paired inputs, numerical checks and timing sweep |
 | `tools/run_benchmark.mjs` | Closed-loop runner with `js`, `cpu`, `cuda` backends |
 | `tools/plot_parallel.py` | Data-driven PNG, SVG and PDF scaling figure |
+| `tools/render_planning_visuals.py` | Compact framework, serial/parallel scheduling animation and control replay |
 | `configs/parallel.json` | Populations, horizons, seeds, warm-up and repetitions |
 | `results/parallel/` | New measured GPU/CPU results and provenance |
 | `tests/` | Planning behavior, scoring parity and worker failure tests |

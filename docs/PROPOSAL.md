@@ -1,4 +1,4 @@
-# GPU-Parallel World-Model Planning
+# Parallel World-Model Planning
 
 ## Project question
 
