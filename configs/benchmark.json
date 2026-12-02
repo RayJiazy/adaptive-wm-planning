@@ -1,0 +1,10 @@
+{
+  "seed": 596,
+  "episodesPerScenario": 30,
+  "maxSteps": 45,
+  "scenarios": ["open", "gate", "clutter"],
+  "methods": ["fixed-small", "fixed-large", "adaptive", "action-only", "gain-only"],
+  "environment": "LatentNav-2D analytic proxy",
+  "backend": "CPU",
+  "goalTolerance": 0.075
+}

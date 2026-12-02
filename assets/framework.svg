@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="340" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 340" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="340"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-340)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="340" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,10%,15%); fill-rule: evenodd;"/>
+			<text x="30" y="311" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,622) scale(1,-1)">02 / THE FRAMEWORK</text>
+			<text x="30" y="280" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(91%,94%,98%); stroke:none;" transform="translate(0,560) scale(1,-1)">Stop when the decision settles.</text>
+			<text x="30" y="258" style="font-family: Helvetica; font-size: 10px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,516) scale(1,-1)">Shared rollout model + CEM search + a decision-level stopping rule</text>
+			<rect x="25" y="115" width="190" height="100" rx="10" ry="0" style="stroke: rgb(16%,23%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,16%,23%); fill-rule: evenodd;"/>
+			<text x="40" y="181" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,362) scale(1,-1)">OBSERVE</text>
+			<text x="40" y="149" style="font-family: Helvetica; font-size: 9px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,298) scale(1,-1)">Current state and goal</text>
+			<rect x="265" y="115" width="190" height="100" rx="10" ry="0" style="stroke: rgb(16%,23%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,16%,23%); fill-rule: evenodd;"/>
+			<text x="280" y="181" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,362) scale(1,-1)">SAMPLE</text>
+			<text x="280" y="149" style="font-family: Helvetica; font-size: 9px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,298) scale(1,-1)">Candidate action sequences</text>
+			<rect x="505" y="115" width="190" height="100" rx="10" ry="0" style="stroke: rgb(16%,23%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,16%,23%); fill-rule: evenodd;"/>
+			<text x="520" y="181" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,362) scale(1,-1)">ROLLOUT</text>
+			<text x="520" y="149" style="font-family: Helvetica; font-size: 9px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,298) scale(1,-1)">Evaluate futures in parallel</text>
+			<rect x="745" y="115" width="190" height="100" rx="10" ry="0" style="stroke: rgb(16%,23%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,16%,23%); fill-rule: evenodd;"/>
+			<text x="760" y="181" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,362) scale(1,-1)">CHECK</text>
+			<text x="760" y="149" style="font-family: Helvetica; font-size: 9px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,298) scale(1,-1)">Action drift + cost gain</text>
+			<rect x="985" y="115" width="190" height="100" rx="10" ry="0" style="stroke: rgb(16%,23%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,16%,23%); fill-rule: evenodd;"/>
+			<text x="1000" y="181" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,362) scale(1,-1)">ACT</text>
+			<text x="1000" y="149" style="font-family: Helvetica; font-size: 9px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,298) scale(1,-1)">Execute one action</text>
+			<path d="M 222,165 L 255,165 Z" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="255 165, 248 169, 248 161" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,87%,78%); fill-rule: evenodd;"/>
+			<path d="M 462,165 L 495,165 Z" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="495 165, 488 169, 488 161" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,87%,78%); fill-rule: evenodd;"/>
+			<path d="M 702,165 L 735,165 Z" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="735 165, 728 169, 728 161" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,87%,78%); fill-rule: evenodd;"/>
+			<path d="M 942,165 L 975,165 Z" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="975 165, 968 169, 968 161" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,87%,78%); fill-rule: evenodd;"/>
+			<path d="M 840,115 L 840,65 Z" style="stroke: rgb(94%,74%,44%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 840,65 L 360,65 Z" style="stroke: rgb(94%,74%,44%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 360,65 L 360,115 Z" style="stroke: rgb(94%,74%,44%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="360 115, 355 107, 365 107" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,74%,44%); fill-rule: evenodd;"/>
+			<text x="420" y="40" style="font-family: Helvetica; font-size: 11px;fill: rgb(94%,74%,44%); stroke:none;" transform="translate(0,80) scale(1,-1)">Still changing? Update the sampling distribution and repeat.</text>
+		</g>
+	</g>
+</svg>

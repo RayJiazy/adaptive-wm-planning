@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "dataOrigin": "measured_analytic_simulation",
+  "description": "Actual executions of the included LatentNav-2D analytic simulator. No pretrained visual world model, real robot, or external benchmark was evaluated.",
+  "timestampUTC": "2026-12-02T07:53:46.374Z",
+  "config": {
+    "seed": 596,
+    "episodesPerScenario": 30,
+    "maxSteps": 45,
+    "scenarios": [
+      "open",
+      "gate",
+      "clutter"
+    ],
+    "methods": [
+      "fixed-small",
+      "fixed-large",
+      "adaptive",
+      "action-only",
+      "gain-only"
+    ],
+    "environment": "LatentNav-2D analytic proxy",
+    "backend": "CPU",
+    "goalTolerance": 0.075
+  },
+  "plannerDefaults": {
+    "horizon": 12,
+    "eliteFraction": 0.12,
+    "smoothing": 0.2,
+    "minStd": 0.08,
+    "minIterations": 3,
+    "patience": 2,
+    "actionThreshold": 0.14,
+    "gainThreshold": 0.025,
+    "useAction": true,
+    "useGain": true
+  },
+  "presets": {
+    "fixed-small": {
+      "label": "Fixed · small",
+      "population": 96,
+      "maxIterations": 3,
+      "adaptive": false
+    },
+    "fixed-large": {
+      "label": "Fixed · large",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": false
+    },
+    "adaptive": {
+      "label": "Adaptive",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true
+    },
+    "action-only": {
+      "label": "Action-only stop",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true,
+      "useGain": false
+    },
+    "gain-only": {
+      "label": "Gain-only stop",
+      "population": 192,
+      "maxIterations": 8,
+      "adaptive": true,
+      "useAction": false
+    }
+  },
+  "platform": {
+    "os": "darwin",
+    "architecture": "arm64",
+    "cpu": "Apple M1 Pro",
+    "node": "v24.22.3"
+  },
+  "elapsedSeconds": 5.01962875,
+  "episodeRows": 450,
+  "planningRows": 5251,
+  "sourceSHA256": {
+    "src/random.js": "4572a3f82d26726a6dd4278d284ea7084326fa585442c1c44b1f71fad3618c88",
+    "src/world.js": "cce54ef7a08844a3deec7c80a730284a02c1cef228533fa0bf942d44b5af27e0",
+    "src/planner.js": "f97bc1227f164da001305fe7497526b23939a5d91095c4e1370dc1859112e1fc",
+    "tools/run_benchmark.mjs": "e50b56dd07005217ae1ebe48c22a1190f7e365345570da6bfdbdf2c9026fd28d",
+    "configs/benchmark.json": "067d79faba33bd3d2b7d1ae35f752a14c3c4d58318fac385e6fb61b856aab6f9"
+  }
+}

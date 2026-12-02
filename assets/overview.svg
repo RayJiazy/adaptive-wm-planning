@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1100" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,10%,15%); fill-rule: evenodd;"/>
+			<text x="30" y="371" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,742) scale(1,-1)">01 / THE RESEARCH QUESTION</text>
+			<text x="30" y="340" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(91%,94%,98%); stroke:none;" transform="translate(0,680) scale(1,-1)">Imagination, on a budget.</text>
+			<text x="30" y="318" style="font-family: Helvetica; font-size: 10px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,636) scale(1,-1)">Adaptive Parallel Planning with Visual World Models</text>
+			<text x="38" y="220" style="font-family: Helvetica-Bold; font-size: 27px;fill: rgb(91%,94%,98%); stroke:none;" transform="translate(0,440) scale(1,-1)">How much thinking does</text>
+			<text x="38" y="183" style="font-family: Helvetica-Bold; font-size: 27px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,366) scale(1,-1)">the next action deserve?</text>
+			<text x="38" y="125" style="font-family: Helvetica; font-size: 13px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,250) scale(1,-1)">Observe a scene. Imagine possible futures.</text>
+			<text x="38" y="100" style="font-family: Helvetica; font-size: 13px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,200) scale(1,-1)">Refine only while the decision is still changing.</text>
+			<rect x="570" y="158" width="92" height="75" rx="10" ry="0" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 1; fill: rgb(10%,18%,26%); fill-rule: evenodd;"/>
+			<circle cx="616" cy="195" r="20" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 2; fill: none; fill-rule: evenodd;"/>
+			<text x="576" y="140" style="font-family: Helvetica; font-size: 10px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,280) scale(1,-1)">OBSERVATION</text>
+			<path d="M 662,195 L 830,85 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,85 L 1010,245 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,103 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,103 L 1010,241 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,121 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,121 L 1010,237 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,139 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,139 L 1010,233 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,157 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,157 L 1010,229 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,175 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,175 L 1010,225 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,193 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,193 L 1010,221 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,211 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,211 L 1010,217 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,229 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,229 L 1010,213 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,247 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,247 L 1010,209 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,265 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 830,265 L 1010,205 Z" style="stroke: rgb(17%,33%,37%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 662,195 L 830,214 Z" style="stroke: rgb(94%,74%,44%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 830,214 L 1010,233 Z" style="stroke: rgb(94%,74%,44%); stroke-linecap: butt; stroke-width: 3;"/>
+			<circle cx="1010" cy="233" r="22" style="stroke: rgb(31%,87%,78%); stroke-linecap: butt; stroke-width: 2; fill: none; fill-rule: evenodd;"/>
+			<text x="994" y="271" style="font-family: Helvetica; font-size: 10px;fill: rgb(31%,87%,78%); stroke:none;" transform="translate(0,542) scale(1,-1)">GOAL</text>
+			<text x="660" y="48" style="font-family: Helvetica; font-size: 10px;fill: rgb(58%,65%,75%); stroke:none;" transform="translate(0,96) scale(1,-1)">MANY POSSIBLE FUTURES. ONE NEXT ACTION.</text>
+		</g>
+	</g>
+</svg>
